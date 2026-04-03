@@ -1,0 +1,36 @@
+# Build directories
+build/
+bin/
+obj/
+
+# qmake / make
+Makefile
+Makefile.*
+*.o
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+
+# Qt generated files
+moc_*.cpp
+moc_*.o
+qrc_*.cpp
+qrc_*.o
+ui_*.h
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+
+# Logs / temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+gui-app
